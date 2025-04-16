@@ -258,7 +258,7 @@ Key mythological elements incorporated:
 - **Huginn and Muninn**: Odin's ravens who flew around the world gathering information
 - **Yggdrasil**: The world tree that connects the nine realms
 - **Gjallarhorn**: Heimdall's horn that will be blown at the onset of Ragnarök
-- **Elder Futhark**: The oldest form of runic alphabets used by Germanic tribes
+- **Elder Futhark**: The oldest form of the runic alphabets used by Germanic tribes
 
 These elements are not just aesthetic choices but are integrated into the gameplay mechanics to create an authentic Norse experience.
 
@@ -267,13 +267,12 @@ These elements are not just aesthetic choices but are integrated into the gamepl
 Join our growing community:
 
 - **The Secret World Discord**: [Join our server](https://discord.gg/uYbYhhVGUE)
-- **Twitter**: [@RuneMatchGame](https://twitter.com/chrisnwasike)
+- **Twitter**: [@chrisnwasike](https://twitter.com/chrisnwasike)
 - **Dev Blog**: [Medium](https://medium.com/@chrisnwasike)
-
 
 ## 📜 License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the MIT License - see the [LICENSE](https://github.com/chrisnwasike/rune-match/blob/main/LICENSE) file for details.
 
 ## 🙏 Acknowledgements
 
