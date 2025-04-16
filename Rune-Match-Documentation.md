@@ -8,7 +8,7 @@
 
 **Rune Match** is an open-source, Norse-themed match-3 puzzle game that combines engaging gameplay with Nordic mythology, built with vanilla JavaScript, jQuery, and Bootstrap 5 on a LAMP stack (Linux, Apache, MySQL, PHP).
 
-[Play the Game](https://chrisnwasike.github.io/rune-match) | [Documentation](https://github.com/chrisnwasike/rune-match/wiki) | [Contribute](https://github.com/chrisnwasike/rune-match/blob/main/CONTRIBUTING.md) | [Development Blog](https://medium.com/@chrisnwasike)
+[Documentation](https://github.com/chrisnwasike/rune-match/wiki) | [Contribute](https://github.com/chrisnwasike/rune-match/blob/main/CONTRIBUTING.md) | [Development Blog](https://medium.com/@chrisnwasike)
 
 ## 🌟 Project Overview
 
@@ -151,7 +151,7 @@ This project is being actively developed according to the following roadmap:
 ### Phase 1: Core Game Mechanics (Current)
 - [x] Initial project setup
 - [x] Game board implementation
-- [x] Matching logic
+- [ ] Matching logic
 - [ ] Basic UI and animations
 - [ ] Score tracking
 
@@ -195,20 +195,20 @@ class GameBoard {
 ```
 
 ### MatchManager Class
-Responsible for identifying valid matches, processing match patterns, and determining when special pieces should be created.
+Will be responsible for identifying valid matches, processing match patterns, and determining when special pieces should be created.
 
 ### ScoreManager Class
-Tracks points, calculates resource conversion, and manages the rewards system.
+Track points, calculate resource conversion, and manage the rewards system.
 
 ### AnimationController Class
-Handles all visual effects including swaps, matches, and special power activations.
+Will handle all visual effects, including swaps, matches, and special power activations.
 
 ### GameSession Class
-The main controller that coordinates all game components and manages the overall game flow.
+The main controller will coordinate all game components and manage the overall game flow.
 
 ## 🌱 Web3 Potential
 
-While Rune Match is currently implemented as a traditional web game, its architecture is designed with potential web3 integrations in mind:
+While Rune Match is currently implemented as a part of the mini-games in [The Secret World](https://secretsotw.com/), its architecture is designed with web3 integrations in mind, but can also be played like a traditional web game:
 
 - **Digital Collectibles**: Special runes and items could be represented as NFTs
 - **On-Chain Achievements**: Game accomplishments could be stored as verifiable credentials
@@ -216,26 +216,14 @@ While Rune Match is currently implemented as a traditional web game, its archite
 - **Community Governance**: Game balance and features could be managed by a DAO
 - **Play-to-Earn**: The reward mechanics could support sustainable P2E models
 
-The project includes conceptual documentation for these potential extensions in the `docs/web3` directory.
-
 ## 🤝 How to Contribute
 
 Contributions are welcome! Whether you're fixing bugs, improving the documentation, or proposing new features, your help is appreciated. See our [Contributing Guidelines](CONTRIBUTING.md) for more information on how to get started.
 
-We use GitHub issues to track public bugs and feature requests. Before filing a new issue, please check if your issue has already been reported.
-
-### Good First Issues
-
-Looking for a way to contribute? Check out our [good first issues](https://github.com/chrisnwasike/rune-match/labels/good%20first%20issue) that are specifically tagged for new contributors.
-
 ## 🎮 Playing the Game
 
-The latest stable version of the game is always available at [https://chrisnwasike.github.io/rune-match](https://chrisnwasike.github.io/rune-match).
+The latest stable version of the game will be available both in The Secret World and on a GitHub-hosted page.
 
-For the best experience:
-- Use a modern browser (Chrome, Firefox, Safari, Edge)
-- Enable JavaScript and cookies
-- Play on a device with a touch screen or mouse
 
 ## 📚 Learning Resources
 
@@ -278,10 +266,10 @@ These elements are not just aesthetic choices but are integrated into the gamepl
 
 Join our growing community:
 
-- **Discord**: [Join our server](https://discord.gg/yourdiscord)
-- **Twitter**: [@RuneMatchGame](https://twitter.com/yourtwitterhandle)
+- **The Secret World Discord**: [Join our server](https://discord.gg/uYbYhhVGUE)
+- **Twitter**: [@RuneMatchGame](https://twitter.com/chrisnwasike)
 - **Dev Blog**: [Medium](https://medium.com/@chrisnwasike)
-- **YouTube**: [Development Videos](https://youtube.com/yourchannel)
+
 
 ## 📜 License
 
@@ -289,10 +277,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🙏 Acknowledgements
 
-- Norse mythology resources and consultation provided by [Nordic Heritage Museum](https://www.nordicmuseum.org/)
-- Runic font by [Viking Font Creator](https://yourlink.com)
-- Sound effects created using [Norse Sound Library](https://yourlink.com)
-- Special thanks to the match-3 game development community for inspiration and shared knowledge
+- Special thanks to The Secret World players for inspiration and motivation, and all the community members of Secret Punks
 
 ---
 
