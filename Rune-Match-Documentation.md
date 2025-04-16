@@ -1,4 +1,4 @@
-![Rune Match Banner](/api/placeholder/1200/400 "Rune Match - Norse-themed Match-3 Game")
+![Rune Match Banner](https://github.com/chrisnwasike/rune-match/blob/main/rune-match-banner.jpg "Rune Match - Norse-themed Match-3 Game")
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)](https://github.com/chrisnwasike/rune-match)
